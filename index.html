@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eee8">
+  <meta name="description" content="Um pequeno álbum de Natal para celebrar nossa história.">
+  <title>Um ano ao seu lado · Natal 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Nós dois, voltar ao início"><span class="brand-icon" aria-hidden="true">♥</span><span>Nós dois</span></a>
+      <button class="music-button" id="musicButton" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13M9 8l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg><span id="musicLabel">Nossa música</span></button>
+    </header>
+    <main id="inicio">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="spark">✦</span> NATAL 2026 <span class="dash"></span> PARA VOCÊ</div>
+          <h1 id="heroTitle">Um ano ao<br>seu <em>lado.</em></h1>
+          <p>Um pedacinho da nossa história, reunido para celebrar tudo o que vivemos juntos.</p>
+          <a class="primary" href="#memorias"><span aria-hidden="true">♥</span> Rever nossas memórias</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✧</span>
+          <div class="polaroid"><span class="tape"></span><img src="assets/foto 7.jpeg" alt="O casal junto em um passeio"><div class="photo-caption">nós, em todos os momentos <span>♡</span></div></div>
+          <div class="seal"><span>COM AMOR</span><b>♥</b><span>2026</span></div>
+        </div>
+      </section>
+      <section class="stats" aria-labelledby="statsTitle">
+        <div class="section-kicker"><span></span> NOSSA HISTÓRIA <span></span></div>
+        <h2 id="statsTitle">O amor em números</h2>
+        <div class="stat-grid">
+          <article class="stat"><div class="stat-icon">♡</div><strong id="days">∞</strong><span id="daysLabel">dias de amor</span></article>
+          <article class="stat"><div class="stat-icon">▧</div><strong id="count">3</strong><span>memórias neste álbum</span></article>
+          <article class="stat"><div class="stat-icon">✧</div><strong>1</strong><span>história só nossa</span></article>
+        </div>
+      </section>
+      <section class="memories" id="memorias" aria-labelledby="memoriesTitle">
+        <div class="section-kicker"><span></span> NOSSO ÁLBUM <span></span></div>
+        <h2 id="memoriesTitle">Momentos que ficam</h2>
+        <p class="section-intro">Alguns capítulos do nosso ano, guardados com carinho.</p>
+        <div id="momentList" class="moment-list"></div>
+        <div class="gallery-heading">Mais lembranças nossas <span>♡</span></div>
+        <div id="gallery" class="gallery" aria-label="Galeria de fotografias"></div>
+      </section>
+      <section class="letter" aria-labelledby="letterTitle">
+        <div class="letter-heart" aria-hidden="true">♥</div>
+        <div class="section-kicker"><span></span> DE MIM PARA VOCÊ <span></span></div>
+        <h2 id="letterTitle">Uma carta de Natal</h2>
+        <p id="letterText"></p>
+        <div class="signature">Com todo o meu amor ♡</div>
+      </section>
+    </main>
+    <footer>Feito com amor <span>♥</span> Natal 2026</footer>
+  </div>
+  <audio id="audio" loop preload="none"></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
