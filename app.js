@@ -63,6 +63,7 @@
 
   if (config.musica) {
     audio.src = config.musica;
+    audio.volume = 0.3;
     const removeFallback = () => {
       document.removeEventListener("pointerdown", startMusic);
       document.removeEventListener("keydown", startMusic);
