@@ -6,8 +6,8 @@ window.albumConfig = {
   tituloMusica: "Nossa música",
   carta: "Se eu pudesse guardar um presente deste ano, seria cada instante ao seu lado. Cada momento compartilhado, cada sorriso teu, cada olhar sustentado nas pausas entre as conversas. Você com certeza foi a melhor parte do meu ano (e olhe que foi o ano em que me formei!), e eu te quero não só para o ano que vem, mas para todo o sempre. Te amo, meu amor, te desejo um Feliz Natal e espero que nossa história continue, sempre tão linda quanto foi até agora.",
   momentos: [
-    { titulo: "Um começo corajoso para duas pessoas tímidas...", data: "", texto: "Primeiro Encontro", foto: "assets/foto 1.jpeg", legenda: "" },
-    { titulo: "Que terminou no maior e mais confortável amor que já senti.", data: "", texto: "Encotro mais Recente", foto: "assets/foto 2.jpeg", legenda: "" },
+    { titulo: "Um começo corajoso para duas pessoas tímidas...", data: "", texto: "Primeiro Encontro", foto: "assets/foto 2.jpeg", legenda: "" },
+    { titulo: "Que terminou no maior e mais confortável amor que já senti.", data: "", texto: "Encotro mais Recente", foto: "assets/foto 12.jpeg", legenda: "" },
     { titulo: "As coisas mais simples", data: "", texto: "viram lembranças especiais com você.", foto: "assets/foto 10.jpeg", legenda: "" }
   ],
   galeria: [
