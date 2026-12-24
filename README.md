@@ -4,7 +4,7 @@ Site estático para GitHub Pages. Os arquivos `index.html`, `style.css`, `app.js
 
 ## Conteúdo
 
-A página usa as 12 fotos `foto 1.jpeg` até `foto 12.jpeg` e a música `ily season.mp3`. O áudio começa quando a pessoa toca no botão e continua em loop até ser pausado.
+A página usa as 12 fotos `foto 1.jpeg` até `foto 12.jpeg` e a música `ily season.mp3`. Ela tenta tocar automaticamente ao abrir a página e continua em loop. Alguns navegadores bloqueiam áudio automático. Nesse caso, a música começa na primeira interação com a página.
 
 Para ajustar a carta, os destaques, a capa, as fotos e a música, edite `config.js`. Preencha `dataInicio` no formato `AAAA-MM-DD` para mostrar a contagem de dias juntos. Enquanto estiver vazio, a página mostra ∞. Os textos dos destaques são sugestões e podem ser personalizados.
 

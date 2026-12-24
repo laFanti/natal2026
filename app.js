@@ -2,17 +2,6 @@
   const config = window.albumConfig;
   const byId = id => document.getElementById(id);
   const audio = byId("audio");
-  const button = byId("musicButton");
-  const label = byId("musicLabel");
-  const toast = byId("toast");
-  let toastTimer;
-
-  function notify(message) {
-    toast.textContent = message;
-    toast.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove("show"), 4200);
-  }
 
   function calendarDate(value) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(value || "")) return null;
@@ -72,28 +61,21 @@
     byId("gallery").append(figure);
   });
 
-  label.textContent = config.tituloMusica || "Nossa música";
-  if (config.musica) audio.src = config.musica;
-  function updateMusicState() {
-    const playing = !audio.paused;
-    button.setAttribute("aria-pressed", String(playing));
-    label.textContent = playing ? "Pausar música" : (config.tituloMusica || "Nossa música");
+  if (config.musica) {
+    audio.src = config.musica;
+    const removeFallback = () => {
+      document.removeEventListener("pointerdown", startMusic);
+      document.removeEventListener("keydown", startMusic);
+    };
+    const startMusic = () => {
+      if (!audio.paused) {
+        removeFallback();
+        return;
+      }
+      audio.play().then(removeFallback).catch(() => {});
+    };
+    document.addEventListener("pointerdown", startMusic);
+    document.addEventListener("keydown", startMusic);
+    startMusic();
   }
-  button.addEventListener("click", async () => {
-    if (!config.musica) {
-      notify("A música ainda não foi adicionada ao álbum.");
-      return;
-    }
-    if (!audio.paused) {
-      audio.pause();
-      return;
-    }
-    try {
-      await audio.play();
-    } catch {
-      notify("Não foi possível tocar a música. Confira o arquivo de áudio.");
-    }
-  });
-  audio.addEventListener("play", updateMusicState);
-  audio.addEventListener("pause", updateMusicState);
 })();

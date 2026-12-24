@@ -7,11 +7,8 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.32;ba
 .topbar{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
 .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 23px Georgia,serif}
 .brand-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:50%;background:var(--wine);color:var(--cream);font:19px Georgia,serif}
-button,a{ -webkit-tap-highlight-color:transparent}
-button:focus-visible,a:focus-visible{outline:3px solid var(--wine);outline-offset:4px}
-.music-button{display:flex;align-items:center;gap:9px;border:1px solid #cda9a4;border-radius:30px;padding:10px 16px;background:var(--cream);color:var(--wine);font:600 14px Arial,sans-serif;cursor:pointer}
-.music-button svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.music-button[aria-pressed=true]{background:var(--wine);color:white}
+a{ -webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--wine);outline-offset:4px}
 .hero{min-height:480px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:30px;padding:42px 26px 48px}
 .eyebrow,.section-kicker{font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--wine);display:flex;align-items:center;gap:10px}
 .spark{font-size:19px}.dash{width:24px;height:1px;background:var(--rose)}
@@ -20,7 +17,7 @@ h1{font-size:clamp(62px,7.7vw,108px);margin:20px 0 19px}
 h1 em{font-weight:400;color:var(--wine)}
 .hero-copy p{font-size:19px;max-width:440px;color:var(--muted);margin:0 0 26px}
 .primary{display:inline-flex;align-items:center;gap:10px;background:var(--wine);color:#fff9f3;text-decoration:none;padding:13px 21px;border-radius:30px;font-weight:600;font-size:15px;box-shadow:0 5px 0 #672135}
-.primary:hover,.music-button:hover{filter:brightness(.95)}
+.primary:hover{filter:brightness(.95)}
 .hero-art{position:relative;min-width:0;padding:15px 22px 12px;display:flex;justify-content:center;align-items:center}
 .polaroid{position:relative;background:#fffaf2;padding:12px 12px 14px;box-shadow:0 15px 27px #60313b30,0 2px 5px #60313b20;transform:rotate(3deg);width:min(100%,425px)}
 .polaroid img{width:100%;display:block;aspect-ratio:1.13;object-fit:cover}
@@ -64,8 +61,6 @@ h2{font-size:clamp(36px,4.2vw,57px)}
 .signature{font:italic 20px Georgia,serif;color:var(--wine)}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:19px 0 25px;border-top:1px solid var(--line)}
 footer span{color:var(--wine)}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:10px 17px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90%;z-index:5;text-align:center;font-size:14px}
-.toast.show{opacity:1}
-@media(max-width:760px){.page{padding:0 20px}.topbar{height:68px}.hero{grid-template-columns:1fr;gap:20px;padding:36px 0 32px}.hero-copy p{font-size:17px}h1{font-size:clamp(62px,14vw,94px);margin:13px 0}.hero-art{max-width:420px;width:100%;margin:auto;padding:10px 25px}.stats{padding:22px 12px}.stat-grid{gap:6px}.stat{padding:12px 4px}.stat strong{font-size:34px}.stat span{font-size:12px}.memories{padding:52px 0 28px}.moment{grid-template-columns:1fr}.moment:nth-child(even) .moment-image{order:0}.moment-copy{padding:20px}.letter{padding:28px 20px}.music-button{padding:8px 12px}}
+@media(max-width:760px){.page{padding:0 20px}.topbar{height:68px}.hero{grid-template-columns:1fr;gap:20px;padding:36px 0 32px}.hero-copy p{font-size:17px}h1{font-size:clamp(62px,14vw,94px);margin:13px 0}.hero-art{max-width:420px;width:100%;margin:auto;padding:10px 25px}.stats{padding:22px 12px}.stat-grid{gap:6px}.stat{padding:12px 4px}.stat strong{font-size:34px}.stat span{font-size:12px}.memories{padding:52px 0 28px}.moment{grid-template-columns:1fr}.moment:nth-child(even) .moment-image{order:0}.moment-copy{padding:20px}.letter{padding:28px 20px}}
 @media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-photo img{height:210px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
